@@ -40,7 +40,7 @@ Aug 2024 - Present (10 months)
 *IT Intern* \
 [*UFPA*](https://campuscastanhal.ufpa.br/) • Internship \
 Skills: `Grafana`, `Zabbix`, `Windows`, `Linux`\
-Aug 2024 - Mar 2025 (8 months)
+Jul 2024 - Feb 2025 (7 months)
 
 Connect with me on [LinkedIn](https://www.linkedin.com/in/aridanpantoja/) for a detailed overview of my work experience.
 
