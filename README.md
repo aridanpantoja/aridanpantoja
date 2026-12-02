@@ -42,6 +42,12 @@ Aug 2024 - Present (10 months)
 Skills: `Grafana`, `Zabbix`, `Windows`, `Linux`\
 Jul 2024 - Feb 2025 (7 months)
 
+[<img align="left" height="92px" width="92px" alt="UFPA Logo" src="https://media.licdn.com/dms/image/v2/C4D0BAQF5pgxwqpTcfw/company-logo_200_200/company-logo_200_200/0/1631330531313?e=1754524800&v=beta&t=wDtFBRbejDN1Ty4E8HWC-d_Awag3T6WYQUMajMZBgVs"/>](https://campuscastanhal.ufpa.br/)
+
+*Computer Science Tutor* \
+[*UFPA*](https://campuscastanhal.ufpa.br/) \
+Aug 2023 - Jul 2024 (11 months)
+
 Connect with me on [LinkedIn](https://www.linkedin.com/in/aridanpantoja/) for a detailed overview of my work experience.
 
 ## My Certifications 
