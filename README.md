@@ -1,9 +1,9 @@
 # Aridan Pantoja 🍃
-- 🔥 Junior Web Developer
+- 🔥 AI Software Engineer — full-stack, from prototype to production
 - ❤️ Passionate about programming and design.
-- 🚀 3+ years of programming experience
+- 🚀 4+ years of programming experience
 - 🎓 Computer Engineering Student at [UFPA](https://ufpa.br/)
-- 💼 Lyceum Trainee at [Techne](https://www.linkedin.com/company/techne-engenharia-e-sistemas/)
+- 💼 Support Analyst at [Techne](https://www.linkedin.com/company/techne-engenharia-e-sistemas/)
 - 🎮 Off-duty, I enjoy playing Counter-Strike.
 
 ## My Stack 💻
@@ -14,39 +14,32 @@
 
 ## My Work Experience 💼
 
-[<img align="left" height="92px" width="92px" alt="Techne Logo" src="https://media.licdn.com/dms/image/v2/D4D0BAQHaSgMW4Dbubg/company-logo_200_200/company-logo_200_200/0/1704979657104/techne_engenharia_e_sistemas_logo?e=1754524800&v=beta&t=dx2xPzgy5MPtLdgiNHCThEkckXuP7xlBnXNrzmixgr4"/>](https://www.linkedin.com/company/techne-engenharia-e-sistemas/)
+**Support Analyst** · [Techne](https://www.linkedin.com/company/techne-engenharia-e-sistemas/) · Remote, Trainee \
+May 2025 - Present \
+Skills: `SQL Server`, `React`, `Node.js`, `TypeScript`, `AI automation`
 
-*Trainee at Lyceum* \
-[*Techne*](https://www.linkedin.com/company/techne-engenharia-e-sistemas/) • Trainee \
-Skills: `SQL Server`\
-May 2025 - Present (1 month)
+**AI Software Engineer** · Seazone · Remote \
+Oct 2025 - Nov 2026 \
+Skills: `Next.js`, `Payload CMS`, `Django`, `TypeScript`, `AWS`, `Docker`
 
-[<img align="left" height="92px" width="92px" alt="Dvexbit Logo" src="https://media.licdn.com/dms/image/v2/D4D0BAQFAWhRR87Zl_Q/company-logo_200_200/B4DZVB9GiKHAAI-/0/1740568292056/biimo_software_logo?e=1754524800&v=beta&t=BrYBN6pGFXe7LEPGHcBreoAhkP1wIitqmNAJpaMPvGg"/>](https://www.linkedin.com/company/dvexbit-softhouse/)
+**Software Engineer** · [Dvexbit](https://www.linkedin.com/company/dvexbit-softhouse/) · Remote \
+Feb 2025 - Sep 2025 \
+Skills: `React`, `Next.js`, `Nest.js`, `TypeScript`, `Docker`, `Scrum & Kanban`
 
-*Front-End Developer* \
-[*Dvexbit*](https://www.linkedin.com/company/dvexbit-softhouse/) • Freelancer \
-Skills: `React`, `Next.js`, `Nest.js`, `Typescript`, `Docker`, `Scrum & Kanban`\
-Mar 2025 - Jun 2025 (3 months)
+**Projects Director** · [LinkJr](https://linkjr.com.br/) · Junior Enterprise \
+Sep 2024 - Sep 2025 \
+Skills: `React`, `Next.js`, `TypeScript`, `PostgreSQL`, `Scrum & Kanban`
 
-[<img align="left" height="92px" width="92px" alt="LinkJr Logo" src="https://media.licdn.com/dms/image/v2/D4E0BAQHaPS3HOuR42A/company-logo_200_200/company-logo_200_200/0/1726182004162/linkjr_logo?e=1754524800&v=beta&t=RS5kgYGqSWmdzaMzR9WWi0XEFVuwTu-zH5olqnQE_js"/>](https://www.linkedin.com/company/linkjr/)
+**IT Intern** · [UFPA](https://campuscastanhal.ufpa.br/) · Internship \
+Jul 2024 - Feb 2025 \
+Skills: `Grafana`, `Zabbix`, `Windows`, `Linux`
 
-*Project Director* \
-[*LinkJr*](https://linkjr.com.br/) • Junior Enterprise \
-Skills: `React`, `Next.js`, `Typescript`, `Prisma`, `Scrum & Kanban`\
-Aug 2024 - Present (10 months)
+**Computer Science Tutor** · [UFPA](https://campuscastanhal.ufpa.br/) \
+Aug 2023 - Jul 2024
 
-[<img align="left" height="92px" width="92px" alt="UFPA Logo" src="https://media.licdn.com/dms/image/v2/C4D0BAQF5pgxwqpTcfw/company-logo_200_200/company-logo_200_200/0/1631330531313?e=1754524800&v=beta&t=wDtFBRbejDN1Ty4E8HWC-d_Awag3T6WYQUMajMZBgVs"/>](https://campuscastanhal.ufpa.br/)
-
-*IT Intern* \
-[*UFPA*](https://campuscastanhal.ufpa.br/) • Internship \
-Skills: `Grafana`, `Zabbix`, `Windows`, `Linux`\
-Jul 2024 - Feb 2025 (7 months)
-
-[<img align="left" height="92px" width="92px" alt="UFPA Logo" src="https://media.licdn.com/dms/image/v2/C4D0BAQF5pgxwqpTcfw/company-logo_200_200/company-logo_200_200/0/1631330531313?e=1754524800&v=beta&t=wDtFBRbejDN1Ty4E8HWC-d_Awag3T6WYQUMajMZBgVs"/>](https://campuscastanhal.ufpa.br/)
-
-*Computer Science Tutor* \
-[*UFPA*](https://campuscastanhal.ufpa.br/) \
-Aug 2023 - Jul 2024 (11 months)
+**Web Developer** · [UFPA](https://campuscastanhal.ufpa.br/) · Scholarship \
+May 2022 - Sep 2023 \
+Skills: `WordPress`, `Joomla`, `JavaScript`, `SEO`, `Figma`
 
 Connect with me on [LinkedIn](https://www.linkedin.com/in/aridanpantoja/) for a detailed overview of my work experience.
 
